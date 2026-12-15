@@ -82,6 +82,20 @@
   "overrides": [
     {
       "files": [
+        "src/ButtonGroup.js",
+        "src/ButtonToolbar.js",
+        "src/CloseButton.js",
+        "src/Dropdown.js",
+        "src/DropdownToggle.js",
+        "src/NavbarToggler.js",
+        "src/UncontrolledAccordion.js"
+      ],
+      "rules": {
+        "react/no-unused-prop-types": 0
+      }
+    },
+    {
+      "files": [
         "testUtils.js"
       ],
       "env": {

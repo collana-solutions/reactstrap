@@ -35,7 +35,6 @@
     "react/no-children-prop": 0,
     "react/require-default-props": 0,
     "react/forbid-prop-types": 0,
-    "react/no-unused-prop-types": 0,
     "jsx-a11y/no-noninteractive-element-interactions": 0,
     "import/no-webpack-loader-syntax": 0,
     "import/no-unresolved": 0,
@@ -81,6 +80,20 @@
     }
   },
   "overrides": [
+    {
+      "files": [
+        "src/ButtonGroup.js",
+        "src/ButtonToolbar.js",
+        "src/CloseButton.js",
+        "src/Dropdown.js",
+        "src/DropdownToggle.js",
+        "src/NavbarToggler.js",
+        "src/UncontrolledAccordion.js"
+      ],
+      "rules": {
+        "react/no-unused-prop-types": 0
+      }
+    },
     {
       "files": [
         "testUtils.js"
